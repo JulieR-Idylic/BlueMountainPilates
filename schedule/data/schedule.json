@@ -1015,9 +1015,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1268,9 +1267,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1651,9 +1649,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1904,9 +1901,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2287,9 +2283,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2496,6 +2491,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-11-29T20:40:47Z",
-  "publishedAt": "2026-11-29T20:44:08.076618+00:00"
+  "sourceLastModified": "2026-11-29T20:44:10Z",
+  "publishedAt": "2026-11-29T21:03:00.332094+00:00"
 }
