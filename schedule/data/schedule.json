@@ -1921,8 +1921,8 @@
       "key": "Web_WeekPlus3",
       "sourceName": "DecWk4",
       "sourceSheet": "Dec",
-      "sourceRange": "A53:H68",
-      "rowCount": 16,
+      "sourceRange": "A53:H69",
+      "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
         13.46484375,
@@ -1935,6 +1935,7 @@
         11.0
       ],
       "rowHeights": [
+        22.5,
         22.5,
         22.5,
         22.5,
@@ -2297,7 +2298,48 @@
             },
             {
               "text": "Julie",
-              "style": "instructor"
+              "style": "instructor",
+              "rowspan": 2
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "*Special*",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "9:30am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             }
           ]
         },
@@ -2455,6 +2497,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-11-29T17:13:12Z",
-  "publishedAt": "2026-11-29T17:13:54.870612+00:00"
+  "sourceLastModified": "2026-11-29T18:13:41Z",
+  "publishedAt": "2026-11-29T18:14:03.638478+00:00"
 }
