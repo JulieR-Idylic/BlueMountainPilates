@@ -453,17 +453,18 @@
               "style": "client"
             },
             {
+              "text": "Ricky R",
+              "style": "client"
+            },
+            {
               "text": "OPEN",
               "style": "open",
               "bold": true
             },
             {
-              "text": "Ricky R",
-              "style": "client"
-            },
-            {
-              "text": "Patti R",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Charlotte W",
@@ -600,7 +601,7 @@
               "bold": true
             },
             {
-              "text": "MAT: Jaime I, Patti R, Maureen M",
+              "text": "MAT: Jaime I, Maureen M",
               "style": "mat",
               "colspan": 5
             },
@@ -2497,6 +2498,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-01T21:53:27Z",
-  "publishedAt": "2026-12-01T21:41:53.269178+00:00"
+  "sourceLastModified": "2026-12-02T15:09:35Z",
+  "publishedAt": "2026-12-02T17:02:02.008470+00:00"
 }
