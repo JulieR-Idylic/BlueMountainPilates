@@ -9,9 +9,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
-        13.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
@@ -600,8 +600,9 @@
               "bold": true
             },
             {
-              "text": "MAT: Jaime I",
-              "style": "mat",
+              "text": "NO CLASS",
+              "style": "no-class",
+              "bold": true,
               "colspan": 5
             },
             {
@@ -657,9 +658,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
-        13.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
@@ -932,8 +933,9 @@
               "style": "client"
             },
             {
-              "text": "Jacque M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1275,9 +1277,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
-        13.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
@@ -1593,8 +1595,9 @@
               "style": "client"
             },
             {
-              "text": "Ann A",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1911,9 +1914,9 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
-        13.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
@@ -2230,8 +2233,9 @@
               "style": "client"
             },
             {
-              "text": "Ann A",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2485,6 +2489,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-03T18:43:36Z",
-  "publishedAt": "2026-12-03T18:45:36.584125+00:00"
+  "sourceLastModified": "2026-12-03T23:13:12Z",
+  "publishedAt": "2026-12-03T23:13:43.009343+00:00"
 }
