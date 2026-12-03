@@ -9,9 +9,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -498,9 +498,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Maureen M",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -601,7 +600,7 @@
               "bold": true
             },
             {
-              "text": "MAT: Jaime I, Maureen M",
+              "text": "MAT: Jaime I",
               "style": "mat",
               "colspan": 5
             },
@@ -658,9 +657,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -969,26 +968,10 @@
               "bold": true
             },
             {
-              "text": "Natasha R",
-              "style": "client"
-            },
-            {
-              "text": "Jeannie M",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "Helen K",
-              "style": "client"
+              "text": "NO CLASS",
+              "style": "no-class",
+              "bold": true,
+              "colspan": 5
             },
             {
               "text": "LeAnne",
@@ -1057,9 +1040,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jeannie M",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1067,8 +1049,8 @@
               "bold": true
             },
             {
-              "text": "",
-              "style": "unavailable"
+              "text": "Helen K",
+              "style": "client"
             },
             {
               "text": "LeAnne",
@@ -1098,7 +1080,7 @@
               "style": "client"
             },
             {
-              "text": "Ricky R",
+              "text": "Vikki W",
               "style": "client"
             },
             {
@@ -1141,9 +1123,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Ricky R",
+              "style": "client"
             },
             {
               "text": "Lisa T",
@@ -1172,8 +1153,9 @@
               "style": "client"
             },
             {
-              "text": "Vikki W",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1293,9 +1275,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -1647,8 +1629,9 @@
               "style": "client"
             },
             {
-              "text": "Heather S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Becky M",
@@ -1682,8 +1665,9 @@
               "bold": true
             },
             {
-              "text": "Linda I",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Kara R",
@@ -1927,9 +1911,9 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -2064,7 +2048,7 @@
               "style": "client"
             },
             {
-              "text": "Julie",
+              "text": "Kristin S",
               "style": "client"
             },
             {
@@ -2098,8 +2082,9 @@
               "style": "client"
             },
             {
-              "text": "Kristin S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2281,8 +2266,9 @@
               "style": "client"
             },
             {
-              "text": "Heather S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Becky M",
@@ -2357,8 +2343,9 @@
               "bold": true
             },
             {
-              "text": "Linda I",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Kara R",
@@ -2498,6 +2485,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-02T15:09:35Z",
-  "publishedAt": "2026-12-02T17:02:02.008470+00:00"
+  "sourceLastModified": "2026-12-03T02:48:36Z",
+  "publishedAt": "2026-12-03T05:54:34.569031+00:00"
 }
