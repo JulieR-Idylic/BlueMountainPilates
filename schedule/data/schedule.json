@@ -747,16 +747,17 @@
               "style": "client"
             },
             {
-              "text": "Kathy R",
-              "style": "client"
-            },
-            {
               "text": "Jenn McD",
               "style": "client"
             },
             {
               "text": "Lu A",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Amy H",
@@ -852,7 +853,7 @@
               "bold": true
             },
             {
-              "text": "Ricky R",
+              "text": "Gretchen R",
               "style": "client"
             },
             {
@@ -1074,11 +1075,7 @@
               "bold": true
             },
             {
-              "text": "Gretchen R",
-              "style": "client"
-            },
-            {
-              "text": "Kathy R",
+              "text": "Ricky R",
               "style": "client"
             },
             {
@@ -1088,6 +1085,11 @@
             {
               "text": "Patti R",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Charlotte W",
@@ -1125,8 +1127,9 @@
               "style": "client"
             },
             {
-              "text": "Ricky R",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Lisa T",
@@ -1366,15 +1369,15 @@
               "style": "client"
             },
             {
-              "text": "Kathy R",
-              "style": "client"
-            },
-            {
               "text": "Patti R",
               "style": "client"
             },
             {
               "text": "Lu A",
+              "style": "client"
+            },
+            {
+              "text": "Kathy R",
               "style": "client"
             },
             {
@@ -1632,17 +1635,17 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
               "text": "Becky M",
               "style": "client"
             },
             {
               "text": "Cricket C",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1668,13 +1671,13 @@
               "bold": true
             },
             {
+              "text": "Kara R",
+              "style": "client"
+            },
+            {
               "text": "OPEN",
               "style": "open",
               "bold": true
-            },
-            {
-              "text": "Kara R",
-              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1714,15 +1717,15 @@
               "style": "client"
             },
             {
-              "text": "Kathy R",
-              "style": "client"
-            },
-            {
               "text": "Ricky R",
               "style": "client"
             },
             {
               "text": "Patti R",
+              "style": "client"
+            },
+            {
+              "text": "Kathy R",
               "style": "client"
             },
             {
@@ -2347,13 +2350,13 @@
               "bold": true
             },
             {
+              "text": "Kara R",
+              "style": "client"
+            },
+            {
               "text": "OPEN",
               "style": "open",
               "bold": true
-            },
-            {
-              "text": "Kara R",
-              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2489,6 +2492,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-03T23:13:12Z",
-  "publishedAt": "2026-12-03T23:13:43.009343+00:00"
+  "sourceLastModified": "2026-12-04T01:18:40Z",
+  "publishedAt": "2026-12-04T06:35:06.873400+00:00"
 }
