@@ -204,17 +204,17 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
               "text": "Kristin J",
               "style": "client"
             },
             {
               "text": "Laura S",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2386,7 +2386,7 @@
               "bold": true
             },
             {
-              "text": "MAT: Jaime I, Patti R, Maureen M",
+              "text": "MAT: Jaime I, Patti R",
               "style": "mat",
               "colspan": 5
             },
@@ -2437,6 +2437,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-06T18:46:19Z",
-  "publishedAt": "2026-12-06T20:45:29.895416+00:00"
+  "sourceLastModified": "2026-12-07T02:06:53Z",
+  "publishedAt": "2026-12-07T02:26:43.791345+00:00"
 }
