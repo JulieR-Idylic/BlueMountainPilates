@@ -205,8 +205,9 @@
               "bold": true
             },
             {
-              "text": "Kristin J",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Laura S",
@@ -335,9 +336,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Kristin J",
+              "style": "client"
             },
             {
               "text": "Becky M",
@@ -2423,6 +2423,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-08T04:48:44Z",
-  "publishedAt": "2026-12-08T04:49:27.931666+00:00"
+  "sourceLastModified": "2026-12-08T16:54:25Z",
+  "publishedAt": "2026-12-08T17:27:46.832750+00:00"
 }
