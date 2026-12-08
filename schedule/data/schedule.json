@@ -255,9 +255,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jen McL",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -283,28 +282,10 @@
               "bold": true
             },
             {
-              "text": "Jen McL",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "",
-              "style": "client",
-              "bold": true
+              "text": "NO CLASS",
+              "style": "no-class",
+              "bold": true,
+              "colspan": 5
             },
             {
               "text": "",
@@ -2442,6 +2423,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-08T00:54:08Z",
-  "publishedAt": "2026-12-08T02:23:03.609491+00:00"
+  "sourceLastModified": "2026-12-08T04:48:44Z",
+  "publishedAt": "2026-12-08T04:49:27.931666+00:00"
 }
