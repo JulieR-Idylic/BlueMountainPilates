@@ -344,8 +344,9 @@
               "style": "client"
             },
             {
-              "text": "Cricket C",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2426,6 +2427,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-08T23:26:03Z",
-  "publishedAt": "2026-12-08T23:39:27.473166+00:00"
+  "sourceLastModified": "2026-12-09T01:59:00Z",
+  "publishedAt": "2026-12-09T11:47:08.272677+00:00"
 }
