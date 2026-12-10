@@ -785,9 +785,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "Cecilia R",
@@ -978,8 +977,9 @@
               "style": "client"
             },
             {
-              "text": "Cricket C",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1130,12 +1130,13 @@
               "style": "client"
             },
             {
-              "text": "Hailee J",
+              "text": "Vikki W",
               "style": "client"
             },
             {
-              "text": "Vikki W",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1237,7 +1238,7 @@
               "style": "client"
             },
             {
-              "text": "Cricket C",
+              "text": "Hailee J",
               "style": "client"
             },
             {
@@ -2428,6 +2429,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-10T17:09:26Z",
-  "publishedAt": "2026-12-10T18:58:47.577099+00:00"
+  "sourceLastModified": "2026-12-10T20:15:13Z",
+  "publishedAt": "2026-12-10T21:38:00.750949+00:00"
 }
