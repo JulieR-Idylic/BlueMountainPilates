@@ -560,7 +560,7 @@
               "bold": true
             },
             {
-              "text": "MAT: Jaime I, Patti R, Maureen M, Jen McL",
+              "text": "MAT: Jaime I, Patti R, Maureen M, Jen McL, Becky M",
               "style": "mat",
               "colspan": 5
             },
@@ -750,12 +750,13 @@
               "style": "client"
             },
             {
-              "text": "Katie C",
+              "text": "Maureen M",
               "style": "client"
             },
             {
-              "text": "Maureen M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1056,7 +1057,7 @@
               "style": "client"
             },
             {
-              "text": "Ricky R",
+              "text": "Katie C",
               "style": "client"
             },
             {
@@ -1103,9 +1104,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Ricky R",
+              "style": "client"
             },
             {
               "text": "Lisa T",
@@ -2472,6 +2472,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-11T03:50:30Z",
-  "publishedAt": "2026-12-11T05:59:54.274942+00:00"
+  "sourceLastModified": "2026-12-11T20:47:37Z",
+  "publishedAt": "2026-12-11T22:40:00.476090+00:00"
 }
