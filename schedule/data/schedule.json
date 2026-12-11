@@ -9,9 +9,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -560,7 +560,7 @@
               "bold": true
             },
             {
-              "text": "MAT: Jaime I, Patti R, Maureen M, Becky M",
+              "text": "MAT: Jaime I, Patti R, Maureen M, Jen McL",
               "style": "mat",
               "colspan": 5
             },
@@ -597,7 +597,7 @@
               "style": "client"
             },
             {
-              "text": "Cricket C",
+              "text": "Hailee J",
               "style": "client"
             },
             {
@@ -617,9 +617,9 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -825,9 +825,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jen McL",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -889,10 +888,6 @@
               "bold": true
             },
             {
-              "text": "Jen McL",
-              "style": "client"
-            },
-            {
               "text": "Jacque M",
               "style": "client"
             },
@@ -901,8 +896,14 @@
               "style": "client"
             },
             {
-              "text": "Gail M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -977,9 +978,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Cricket C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1166,9 +1166,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Gail M",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1238,7 +1237,7 @@
               "style": "client"
             },
             {
-              "text": "Hailee J",
+              "text": "Cricket C",
               "style": "client"
             },
             {
@@ -1258,9 +1257,9 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -1839,13 +1838,13 @@
       "key": "Web_WeekPlus3",
       "sourceName": "Jan27Wk1",
       "sourceSheet": "Jan27",
-      "sourceRange": "A2:H16",
-      "rowCount": 15,
+      "sourceRange": "A2:H17",
+      "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.3984375,
+        10.0,
+        13.0,
         13.0,
         13.0,
         13.0,
@@ -1853,6 +1852,7 @@
         11.0
       ],
       "rowHeights": [
+        22.5,
         22.5,
         22.5,
         22.5,
@@ -2096,6 +2096,49 @@
               "text": "OPEN",
               "style": "open",
               "bold": true
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "11:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "",
+              "style": "instructor"
             }
           ]
         },
@@ -2429,6 +2472,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-10T20:15:13Z",
-  "publishedAt": "2026-12-10T21:38:00.750949+00:00"
+  "sourceLastModified": "2026-12-11T03:50:30Z",
+  "publishedAt": "2026-12-11T05:59:54.274942+00:00"
 }
