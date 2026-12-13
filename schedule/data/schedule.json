@@ -102,13 +102,13 @@
               "style": "client"
             },
             {
+              "text": "Kathy R",
+              "style": "client"
+            },
+            {
               "text": "OPEN",
               "style": "open",
               "bold": true
-            },
-            {
-              "text": "Kathy R",
-              "style": "client"
             },
             {
               "text": "Amy H",
@@ -2453,6 +2453,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-13T18:42:29Z",
-  "publishedAt": "2026-12-13T19:43:36.534551+00:00"
+  "sourceLastModified": "2026-12-13T19:50:23Z",
+  "publishedAt": "2026-12-13T20:37:21.310458+00:00"
 }
