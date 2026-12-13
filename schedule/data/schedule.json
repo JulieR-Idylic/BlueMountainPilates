@@ -9,14 +9,14 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.44921875,
-        9.953125,
-        13.046875,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        11.703125,
-        11.02734375
+        11.73046875,
+        11.0
       ],
       "rowHeights": [
         22.5,
@@ -134,21 +134,22 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
               "text": "Moira C",
-              "style": "client"
-            },
-            {
-              "text": "Maureen M",
               "style": "client"
             },
             {
               "text": "Kristin S",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -174,17 +175,17 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
               "text": "Cricket C",
               "style": "client"
             },
             {
               "text": "Cecilia R",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -211,16 +212,17 @@
               "style": "client"
             },
             {
-              "text": "Kristin J",
-              "style": "client"
-            },
-            {
               "text": "Laura S",
               "style": "client"
             },
             {
               "text": "Jen McL",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -650,14 +652,14 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.44921875,
-        9.953125,
-        13.046875,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        11.703125,
-        11.02734375
+        11.73046875,
+        11.0
       ],
       "rowHeights": [
         22.5,
@@ -740,13 +742,13 @@
               "style": "client"
             },
             {
+              "text": "Patti R",
+              "style": "client"
+            },
+            {
               "text": "OPEN",
               "style": "open",
               "bold": true
-            },
-            {
-              "text": "Patti R",
-              "style": "client"
             },
             {
               "text": "OPEN",
@@ -789,8 +791,9 @@
               "style": "client"
             },
             {
-              "text": "Kristin S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Patti R",
@@ -851,12 +854,13 @@
               "style": "client"
             },
             {
-              "text": "Kristin J",
+              "text": "Laura S",
               "style": "client"
             },
             {
-              "text": "Laura S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1010,13 +1014,13 @@
               "style": "client"
             },
             {
+              "text": "Becky M",
+              "style": "client"
+            },
+            {
               "text": "OPEN",
               "style": "open",
               "bold": true
-            },
-            {
-              "text": "Becky M",
-              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1052,9 +1056,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Kristin S",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1235,14 +1238,14 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.44921875,
-        9.953125,
-        13.046875,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        11.703125,
-        11.02734375
+        11.73046875,
+        11.0
       ],
       "rowHeights": [
         22.5,
@@ -1437,12 +1440,13 @@
               "style": "client"
             },
             {
-              "text": "Kristin J",
+              "text": "Laura S",
               "style": "client"
             },
             {
-              "text": "Laura S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1820,14 +1824,14 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.44921875,
-        9.953125,
-        13.046875,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        11.703125,
-        11.02734375
+        11.73046875,
+        11.0
       ],
       "rowHeights": [
         22.5,
@@ -2090,9 +2094,8 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Vikki W",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2450,6 +2453,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-13T15:58:40Z",
-  "publishedAt": "2026-12-13T17:23:54.054125+00:00"
+  "sourceLastModified": "2026-12-13T18:42:29Z",
+  "publishedAt": "2026-12-13T19:43:36.534551+00:00"
 }
