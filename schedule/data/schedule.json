@@ -624,8 +624,9 @@
               "style": "client"
             },
             {
-              "text": "Kristin S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Melissa C",
@@ -782,12 +783,13 @@
               "style": "client"
             },
             {
-              "text": "Moira C",
+              "text": "Katie C",
               "style": "client"
             },
             {
-              "text": "Katie C",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -987,7 +989,7 @@
             },
             {
               "text": "",
-              "style": "client"
+              "style": "unavailable"
             },
             {
               "text": "LeAnne",
@@ -2452,6 +2454,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-14T05:15:38Z",
-  "publishedAt": "2026-12-14T08:46:00.080023+00:00"
+  "sourceLastModified": "2026-12-14T18:58:18Z",
+  "publishedAt": "2026-12-14T23:54:42.701772+00:00"
 }
