@@ -1019,9 +1019,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Robin G",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1647,9 +1646,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Robin G",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2454,6 +2452,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-14T18:58:18Z",
-  "publishedAt": "2026-12-14T23:54:42.701772+00:00"
+  "sourceLastModified": "2026-12-15T03:08:52Z",
+  "publishedAt": "2026-12-15T10:11:19.219830+00:00"
 }
