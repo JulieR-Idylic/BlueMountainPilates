@@ -897,9 +897,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jacque M",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -935,16 +934,17 @@
               "style": "client"
             },
             {
-              "text": "Jacque M",
-              "style": "client"
-            },
-            {
               "text": "Angie P",
               "style": "client"
             },
             {
               "text": "Gail M",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1023,9 +1023,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Gretchen R",
+              "style": "client"
             },
             {
               "text": "Charlotte W",
@@ -2452,6 +2451,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-15T03:08:52Z",
-  "publishedAt": "2026-12-15T10:11:19.219830+00:00"
+  "sourceLastModified": "2026-12-15T21:57:17Z",
+  "publishedAt": "2026-12-16T01:44:41.471434+00:00"
 }
