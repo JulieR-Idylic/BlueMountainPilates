@@ -9,13 +9,13 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
-        10.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -453,8 +453,9 @@
               "style": "client"
             },
             {
-              "text": "Katie C",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Patti R",
@@ -655,13 +656,13 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
-        10.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -1241,13 +1242,13 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
-        10.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -1575,9 +1576,8 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "",
+              "style": "unavailable"
             },
             {
               "text": "LeAnne",
@@ -1677,9 +1677,8 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Kara R",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1698,7 +1697,7 @@
             },
             {
               "text": "Helen K",
-              "style": "unavailable"
+              "style": "client"
             },
             {
               "text": "LeAnne",
@@ -1827,13 +1826,13 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
-        10.0,
+        13.46484375,
+        9.9296875,
+        13.06640625,
         13.0,
         13.0,
         13.0,
-        13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -2456,6 +2455,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-17T01:33:31Z",
-  "publishedAt": "2026-12-17T01:52:15.554111+00:00"
+  "sourceLastModified": "2026-12-17T17:30:56Z",
+  "publishedAt": "2026-12-17T17:58:31.799583+00:00"
 }
