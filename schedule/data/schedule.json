@@ -262,9 +262,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Hailee J",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -446,6 +445,7 @@
             {
               "text": "NO CLASS",
               "style": "no-class",
+              "bold": true,
               "colspan": 5
             },
             {
@@ -2425,6 +2425,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-20T20:17:48Z",
-  "publishedAt": "2026-12-20T20:42:00.026143+00:00"
+  "sourceLastModified": "2026-12-20T22:43:02Z",
+  "publishedAt": "2026-12-20T23:53:19.702382+00:00"
 }
