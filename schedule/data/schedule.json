@@ -154,8 +154,9 @@
               "bold": true
             },
             {
-              "text": "Patti R",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             }
           ]
         },
@@ -2425,6 +2426,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-20T22:43:02Z",
-  "publishedAt": "2026-12-20T23:53:19.702382+00:00"
+  "sourceLastModified": "2026-12-21T20:10:28Z",
+  "publishedAt": "2026-12-21T21:11:33.826847+00:00"
 }
