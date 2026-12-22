@@ -264,8 +264,9 @@
               "style": "client"
             },
             {
-              "text": "Hailee J",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -299,9 +300,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Hailee J",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -849,9 +849,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Melissa C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1055,8 +1054,8 @@
               "bold": true
             },
             {
-              "text": "Helen K",
-              "style": "client"
+              "text": "",
+              "style": "unavailable"
             },
             {
               "text": "LeAnne",
@@ -1547,9 +1546,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Melissa C",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2451,6 +2449,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-22T03:35:56Z",
-  "publishedAt": "2026-12-22T09:35:53.155816+00:00"
+  "sourceLastModified": "2026-12-22T18:42:56Z",
+  "publishedAt": "2026-12-22T19:29:38.450706+00:00"
 }
