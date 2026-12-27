@@ -9,14 +9,14 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.44921875,
+        9.953125,
+        13.046875,
         13.0,
         13.0,
         13.0,
-        11.73046875,
-        11.0
+        11.703125,
+        11.02734375
       ],
       "rowHeights": [
         22.5,
@@ -177,9 +177,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Robin G",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -416,8 +415,9 @@
               "style": "client"
             },
             {
-              "text": "Robin G",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -592,14 +592,14 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.44921875,
+        9.953125,
+        13.046875,
         13.0,
         13.0,
         13.0,
-        11.73046875,
-        11.0
+        11.703125,
+        11.02734375
       ],
       "rowHeights": [
         22.5,
@@ -1144,9 +1144,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Robin G",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1229,14 +1228,14 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.44921875,
+        9.953125,
+        13.046875,
         13.0,
         13.0,
         13.0,
-        11.73046875,
-        11.0
+        11.703125,
+        11.02734375
       ],
       "rowHeights": [
         22.5,
@@ -1785,9 +1784,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Robin G",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -1870,14 +1868,14 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.46484375,
-        9.9296875,
-        13.06640625,
+        13.44921875,
+        9.953125,
+        13.046875,
         13.0,
         13.0,
         13.0,
-        11.73046875,
-        11.0
+        11.703125,
+        11.02734375
       ],
       "rowHeights": [
         22.5,
@@ -2500,6 +2498,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-27T01:16:17Z",
-  "publishedAt": "2026-12-27T00:51:50.540107+00:00"
+  "sourceLastModified": "2026-12-27T17:04:17Z",
+  "publishedAt": "2026-12-27T18:08:56.981452+00:00"
 }
