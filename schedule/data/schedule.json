@@ -143,12 +143,13 @@
               "style": "client"
             },
             {
-              "text": "Katie C",
+              "text": "Kristin S",
               "style": "client"
             },
             {
-              "text": "Kristin S",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2498,6 +2499,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-27T18:37:30Z",
-  "publishedAt": "2026-12-27T18:38:07.038251+00:00"
+  "sourceLastModified": "2026-12-27T22:24:09Z",
+  "publishedAt": "2026-12-27T22:25:05.191072+00:00"
 }
