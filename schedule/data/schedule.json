@@ -95,10 +95,6 @@
               "bold": true
             },
             {
-              "text": "Jeff S",
-              "style": "client"
-            },
-            {
               "text": "Kathy R",
               "style": "client"
             },
@@ -109,6 +105,11 @@
             {
               "text": "Patti R",
               "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Amy H",
@@ -415,9 +416,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Kristin S",
+              "style": "client"
             },
             {
               "text": "OPEN",
@@ -2498,6 +2498,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-27T18:16:40Z",
-  "publishedAt": "2026-12-27T18:17:41.671057+00:00"
+  "sourceLastModified": "2026-12-27T18:37:30Z",
+  "publishedAt": "2026-12-27T18:38:07.038251+00:00"
 }
