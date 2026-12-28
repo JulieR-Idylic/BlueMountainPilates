@@ -1115,8 +1115,9 @@
               "bold": true
             },
             {
-              "text": "Jan F",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             }
           ]
         },
@@ -2499,6 +2500,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-27T22:24:09Z",
-  "publishedAt": "2026-12-27T22:25:05.191072+00:00"
+  "sourceLastModified": "2026-12-28T00:49:57Z",
+  "publishedAt": "2026-12-28T02:15:30.585596+00:00"
 }
