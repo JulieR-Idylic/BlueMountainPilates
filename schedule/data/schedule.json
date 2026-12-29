@@ -422,9 +422,8 @@
               "style": "client"
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Kathy R",
+              "style": "client"
             },
             {
               "text": "Gretchen R",
@@ -883,9 +882,8 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jen McL",
+              "style": "client"
             },
             {
               "text": "",
@@ -1355,8 +1353,9 @@
               "bold": true
             },
             {
-              "text": "Moira C",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "Katie C",
@@ -2500,6 +2499,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-29T02:31:11Z",
-  "publishedAt": "2026-12-29T04:37:10.154999+00:00"
+  "sourceLastModified": "2026-12-29T20:07:23Z",
+  "publishedAt": "2026-12-29T20:13:48.421099+00:00"
 }
