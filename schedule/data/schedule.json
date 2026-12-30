@@ -9,13 +9,13 @@
       "rowCount": 17,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
+        13.3984375,
         10.0,
         13.0,
         13.0,
         13.0,
         13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -234,7 +234,7 @@
             {
               "text": "Julie",
               "style": "instructor",
-              "rowspan": 2
+              "rowspan": 3
             }
           ]
         },
@@ -306,10 +306,6 @@
               "text": "OPEN",
               "style": "open",
               "bold": true
-            },
-            {
-              "text": "",
-              "style": "instructor"
             }
           ]
         },
@@ -444,27 +440,10 @@
               "bold": true
             },
             {
-              "text": "Kara R",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "",
-              "style": "unavailable"
+              "text": "NO CLASS",
+              "style": "no-class",
+              "bold": true,
+              "colspan": 5
             },
             {
               "text": "LeAnne",
@@ -593,13 +572,13 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
+        13.3984375,
         10.0,
         13.0,
         13.0,
         13.0,
         13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -1230,13 +1209,13 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
+        13.3984375,
         10.0,
         13.0,
         13.0,
         13.0,
         13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -1591,8 +1570,9 @@
               "style": "client"
             },
             {
-              "text": "Becky M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1871,13 +1851,13 @@
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.42578125,
+        13.3984375,
         10.0,
         13.0,
         13.0,
         13.0,
         13.0,
-        11.7109375,
+        11.73046875,
         11.0
       ],
       "rowHeights": [
@@ -2231,8 +2211,9 @@
               "style": "client"
             },
             {
-              "text": "Becky M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2500,6 +2481,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-30T02:38:10Z",
-  "publishedAt": "2026-12-30T01:36:00.257972+00:00"
+  "sourceLastModified": "2026-12-30T17:23:37Z",
+  "publishedAt": "2026-12-30T19:46:06.903813+00:00"
 }
