@@ -3,583 +3,20 @@
   "weeks": [
     {
       "key": "Web_ThisWeek",
-      "sourceName": "DecWk5",
-      "sourceSheet": "Dec",
-      "sourceRange": "A72:H88",
-      "rowCount": 17,
-      "columnCount": 8,
-      "columnWidths": [
-        13.3984375,
-        10.0,
-        13.0,
-        13.0,
-        13.0,
-        13.0,
-        11.73046875,
-        11.0
-      ],
-      "rowHeights": [
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5,
-        22.5
-      ],
-      "rows": [
-        {
-          "tone": "neutral",
-          "cells": [
-            {
-              "text": "",
-              "style": "column-header"
-            },
-            {
-              "text": "",
-              "style": "column-header"
-            },
-            {
-              "text": "Reformer",
-              "style": "column-header",
-              "bold": true
-            },
-            {
-              "text": "Reformer",
-              "style": "column-header",
-              "bold": true
-            },
-            {
-              "text": "Reformer",
-              "style": "column-header",
-              "bold": true
-            },
-            {
-              "text": "Reformer",
-              "style": "column-header",
-              "bold": true
-            },
-            {
-              "text": "CCB",
-              "style": "column-header",
-              "bold": true
-            },
-            {
-              "text": "Instructor",
-              "style": "column-header",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "Mon Dec 28",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "8:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Jenn McD",
-              "style": "client"
-            },
-            {
-              "text": "Patti R",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "Amy H",
-              "style": "client"
-            },
-            {
-              "text": "Julie",
-              "style": "instructor",
-              "rowspan": 3
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "9:30am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Lisa T",
-              "style": "client"
-            },
-            {
-              "text": "Kristin S",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "11:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Jan F",
-              "style": "client"
-            },
-            {
-              "text": "Becky G",
-              "style": "client"
-            },
-            {
-              "text": "Robin G",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "Tue Dec 29",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "8:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Ricky R",
-              "style": "client"
-            },
-            {
-              "text": "Laura S",
-              "style": "client"
-            },
-            {
-              "text": "Kathy R",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "Julie",
-              "style": "instructor",
-              "rowspan": 3
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "9:30am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "Betsy C",
-              "style": "client"
-            },
-            {
-              "text": "Melissa C",
-              "style": "client"
-            },
-            {
-              "text": "Moira C",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "11:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Jen McL",
-              "style": "client"
-            },
-            {
-              "text": "Jacque M",
-              "style": "client"
-            },
-            {
-              "text": "Angie P",
-              "style": "client"
-            },
-            {
-              "text": "Gail M",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "5:15pm",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Natasha R",
-              "style": "client"
-            },
-            {
-              "text": "Jeannie M",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "",
-              "style": "unavailable"
-            },
-            {
-              "text": "LeAnne",
-              "style": "instructor"
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "Wed  Dec 30",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "8:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Amy H",
-              "style": "client"
-            },
-            {
-              "text": "Becky M",
-              "style": "client"
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
-            },
-            {
-              "text": "Julie",
-              "style": "instructor",
-              "rowspan": 2
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "*Special*",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "9:30am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "Maureen M",
-              "style": "client"
-            },
-            {
-              "text": "Charlotte W",
-              "style": "client"
-            },
-            {
-              "text": "Kristin S",
-              "style": "client"
-            },
-            {
-              "text": "Kathy R",
-              "style": "client"
-            },
-            {
-              "text": "Gretchen R",
-              "style": "client"
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "5:15pm",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "NO CLASS",
-              "style": "no-class",
-              "bold": true,
-              "colspan": 5
-            },
-            {
-              "text": "LeAnne",
-              "style": "instructor"
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "Thu Dec 31",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "8:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "NO CLASSES: HOLIDAY",
-              "style": "no-class",
-              "bold": true,
-              "rowspan": 4,
-              "colspan": 5
-            },
-            {
-              "text": "Julie",
-              "style": "instructor",
-              "rowspan": 4
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "9:30am",
-              "style": "time",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "11:00am",
-              "style": "time",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "blue",
-          "cells": [
-            {
-              "text": "",
-              "style": "day"
-            },
-            {
-              "text": "12:30pm",
-              "style": "time",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "Fri  Jan 1",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "8:00am",
-              "style": "time",
-              "bold": true
-            },
-            {
-              "text": "NO CLASSES: HOLIDAY",
-              "style": "no-class",
-              "bold": true,
-              "rowspan": 2,
-              "colspan": 5
-            },
-            {
-              "text": "Julie",
-              "style": "instructor",
-              "rowspan": 2
-            }
-          ]
-        },
-        {
-          "tone": "green",
-          "cells": [
-            {
-              "text": "",
-              "style": "day",
-              "bold": true
-            },
-            {
-              "text": "9:30am",
-              "style": "time",
-              "bold": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "Web_NextWeek",
-      "sourceName": "Jan27Wk1",
-      "sourceSheet": "Jan27",
+      "sourceName": "JanWk1",
+      "sourceSheet": "Jan",
       "sourceRange": "A2:H17",
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
         13.0,
-        13.0,
-        13.0,
-        13.0,
+        10.86328125,
         11.73046875,
-        11.0
+        12.1328125,
+        13.0,
+        13.265625,
+        13.0,
+        10.0
       ],
       "rowHeights": [
         22.5,
@@ -1202,21 +639,21 @@
       ]
     },
     {
-      "key": "Web_WeekPlus2",
-      "sourceName": "Jan27Wk2",
-      "sourceSheet": "Jan27",
+      "key": "Web_NextWeek",
+      "sourceName": "JanWk2",
+      "sourceSheet": "Jan",
       "sourceRange": "A19:H34",
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
         13.0,
-        13.0,
-        13.0,
-        13.0,
+        10.86328125,
         11.73046875,
-        11.0
+        12.1328125,
+        13.0,
+        13.265625,
+        13.0,
+        10.0
       ],
       "rowHeights": [
         22.5,
@@ -1843,21 +1280,21 @@
       ]
     },
     {
-      "key": "Web_WeekPlus3",
-      "sourceName": "Jan27Wk3",
-      "sourceSheet": "Jan27",
+      "key": "Web_WeekPlus2",
+      "sourceName": "JanWk3",
+      "sourceSheet": "Jan",
       "sourceRange": "A36:H51",
       "rowCount": 16,
       "columnCount": 8,
       "columnWidths": [
-        13.3984375,
-        10.0,
         13.0,
-        13.0,
-        13.0,
-        13.0,
+        10.86328125,
         11.73046875,
-        11.0
+        12.1328125,
+        13.0,
+        13.265625,
+        13.0,
+        10.0
       ],
       "rowHeights": [
         22.5,
@@ -2477,8 +1914,644 @@
           ]
         }
       ]
+    },
+    {
+      "key": "Web_WeekPlus3",
+      "sourceName": "JanWk4",
+      "sourceSheet": "Jan",
+      "sourceRange": "A53:H68",
+      "rowCount": 16,
+      "columnCount": 8,
+      "columnWidths": [
+        13.0,
+        10.86328125,
+        11.73046875,
+        12.1328125,
+        13.0,
+        13.265625,
+        13.0,
+        10.0
+      ],
+      "rowHeights": [
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        22.5,
+        31.5,
+        22.5,
+        22.5
+      ],
+      "rows": [
+        {
+          "tone": "neutral",
+          "cells": [
+            {
+              "text": "",
+              "style": "column-header"
+            },
+            {
+              "text": "",
+              "style": "column-header"
+            },
+            {
+              "text": "Reformer",
+              "style": "column-header",
+              "bold": true
+            },
+            {
+              "text": "Reformer",
+              "style": "column-header",
+              "bold": true
+            },
+            {
+              "text": "Reformer",
+              "style": "column-header",
+              "bold": true
+            },
+            {
+              "text": "Reformer",
+              "style": "column-header",
+              "bold": true
+            },
+            {
+              "text": "CCB",
+              "style": "column-header",
+              "bold": true
+            },
+            {
+              "text": "Instructor",
+              "style": "column-header",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "Mon Jan 25",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "8:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Jeff S",
+              "style": "client"
+            },
+            {
+              "text": "Kathy R",
+              "style": "client"
+            },
+            {
+              "text": "Jenn McD",
+              "style": "client"
+            },
+            {
+              "text": "Lu A",
+              "style": "client"
+            },
+            {
+              "text": "Amy H",
+              "style": "client"
+            },
+            {
+              "text": "Julie",
+              "style": "instructor",
+              "rowspan": 3
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "9:30am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Moira C",
+              "style": "client"
+            },
+            {
+              "text": "Kristin S",
+              "style": "client"
+            },
+            {
+              "text": "Katie C",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "Patti R",
+              "style": "client"
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "11:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Jan F",
+              "style": "client"
+            },
+            {
+              "text": "Becky G",
+              "style": "client"
+            },
+            {
+              "text": "Cecilia R",
+              "style": "client"
+            },
+            {
+              "text": "Cricket C",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "Tue Jan 26",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "8:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Ricky R",
+              "style": "client"
+            },
+            {
+              "text": "Kristin J",
+              "style": "client"
+            },
+            {
+              "text": "Charlotte W",
+              "style": "client"
+            },
+            {
+              "text": "Jacque M",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "Julie",
+              "style": "instructor",
+              "rowspan": 2
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "9:30am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Phil M",
+              "style": "client"
+            },
+            {
+              "text": "Carol M",
+              "style": "client"
+            },
+            {
+              "text": "Deborah C",
+              "style": "client"
+            },
+            {
+              "text": "Betsy C",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "11:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Jacque M",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "Jen McL",
+              "style": "client"
+            },
+            {
+              "text": "",
+              "style": "instructor"
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "5:15pm",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Natasha R",
+              "style": "client"
+            },
+            {
+              "text": "Jeannie M",
+              "style": "client"
+            },
+            {
+              "text": "Ann A",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "Helen K",
+              "style": "client"
+            },
+            {
+              "text": "LeAnne",
+              "style": "instructor"
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "Wed  Jan 27",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "8:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Amy H",
+              "style": "client"
+            },
+            {
+              "text": "Heather S",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "Julie",
+              "style": "instructor"
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "5:15pm",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Linda I",
+              "style": "client"
+            },
+            {
+              "text": "Kara R",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "",
+              "style": "unavailable"
+            },
+            {
+              "text": "LeAnne",
+              "style": "instructor"
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "Thu Jan 28",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "8:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Gretchen R",
+              "style": "client"
+            },
+            {
+              "text": "Kathy R",
+              "style": "client"
+            },
+            {
+              "text": "Ricky R",
+              "style": "client"
+            },
+            {
+              "text": "Patti R",
+              "style": "client"
+            },
+            {
+              "text": "Charlotte W",
+              "style": "client"
+            },
+            {
+              "text": "Julie",
+              "style": "instructor",
+              "rowspan": 4
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "9:30am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Phil M",
+              "style": "client"
+            },
+            {
+              "text": "Carol M",
+              "style": "client"
+            },
+            {
+              "text": "Nicola C",
+              "style": "client"
+            },
+            {
+              "text": "Maureen M",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "11:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Angie P",
+              "style": "client"
+            },
+            {
+              "text": "Hailee J",
+              "style": "client"
+            },
+            {
+              "text": "Vikki W",
+              "style": "client"
+            },
+            {
+              "text": "Cricket C",
+              "style": "client"
+            },
+            {
+              "text": "Jan F",
+              "style": "client"
+            }
+          ]
+        },
+        {
+          "tone": "blue",
+          "cells": [
+            {
+              "text": "",
+              "style": "day"
+            },
+            {
+              "text": "12:30pm",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Jen McL",
+              "style": "client"
+            },
+            {
+              "text": "Gail M",
+              "style": "client"
+            },
+            {
+              "text": "Robin G",
+              "style": "client"
+            },
+            {
+              "text": "Alan C",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "Fri  Jan 29",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "8:00am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "MAT: Patti R",
+              "style": "mat",
+              "colspan": 5
+            },
+            {
+              "text": "Julie",
+              "style": "instructor",
+              "rowspan": 2
+            }
+          ]
+        },
+        {
+          "tone": "green",
+          "cells": [
+            {
+              "text": "",
+              "style": "day",
+              "bold": true
+            },
+            {
+              "text": "9:30am",
+              "style": "time",
+              "bold": true
+            },
+            {
+              "text": "Deborah C",
+              "style": "client"
+            },
+            {
+              "text": "Kristin S",
+              "style": "client"
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            },
+            {
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
+            }
+          ]
+        }
+      ]
     }
   ],
-  "sourceLastModified": "2026-12-30T22:10:33Z",
-  "publishedAt": "2026-12-30T22:44:46.110386+00:00"
+  "sourceLastModified": "2026-12-30T23:18:27Z",
+  "publishedAt": "2026-12-30T23:19:24.147504+00:00"
 }
