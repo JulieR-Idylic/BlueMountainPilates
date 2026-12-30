@@ -1499,9 +1499,8 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jen McL",
+              "style": "client"
             },
             {
               "text": "",
@@ -2140,9 +2139,8 @@
               "bold": true
             },
             {
-              "text": "OPEN",
-              "style": "open",
-              "bold": true
+              "text": "Jen McL",
+              "style": "client"
             },
             {
               "text": "",
@@ -2481,6 +2479,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-30T17:23:37Z",
-  "publishedAt": "2026-12-30T19:46:06.903813+00:00"
+  "sourceLastModified": "2026-12-30T22:10:33Z",
+  "publishedAt": "2026-12-30T22:44:46.110386+00:00"
 }
