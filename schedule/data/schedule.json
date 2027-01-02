@@ -218,8 +218,9 @@
               "style": "client"
             },
             {
-              "text": "Charlotte W",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -325,8 +326,9 @@
               "bold": true
             },
             {
-              "text": "Ann A",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -847,12 +849,13 @@
               "style": "client"
             },
             {
-              "text": "Charlotte W",
+              "text": "Laura S",
               "style": "client"
             },
             {
-              "text": "Jacque M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -1482,12 +1485,13 @@
               "style": "client"
             },
             {
-              "text": "Charlotte W",
+              "text": "Laura S",
               "style": "client"
             },
             {
-              "text": "Jacque M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2114,12 +2118,13 @@
               "style": "client"
             },
             {
-              "text": "Charlotte W",
+              "text": "Laura S",
               "style": "client"
             },
             {
-              "text": "Jacque M",
-              "style": "client"
+              "text": "OPEN",
+              "style": "open",
+              "bold": true
             },
             {
               "text": "OPEN",
@@ -2536,6 +2541,6 @@
       ]
     }
   ],
-  "sourceLastModified": "2026-12-31T23:47:23Z",
-  "publishedAt": "2026-12-31T20:19:41.941001+00:00"
+  "sourceLastModified": "2027-01-02T00:37:20Z",
+  "publishedAt": "2027-01-02T01:36:06.748292+00:00"
 }
